@@ -1,0 +1,14 @@
+{
+  "code": "ur",
+  "name": "Urdu",
+  "nativeName": "اردو",
+  "flag": "🇵🇰",
+  "dir": "rtl",
+  "themeColor": "#1B8A5A",
+  "description": "اردو حروفِ تہجی سیکھیں",
+  "letters": [
+    { "letter": "ا", "name": "الف", "sound": "ا",
+      "words": [ ... ], "phrase": "الف — انار", "strokes": [] },
+    ...
+  ]
+}
